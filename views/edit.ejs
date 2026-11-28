@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Edit Your Post</h1>
+    <h2>id:<%= post.id %></h2>
+    <h3>username:@<%= post.username %></h3>
+    <form action="/posts/<%= post.id %>/?_method=PUT" method="post">
+        <textarea name="content" id=""><%= post.content %></textarea>
+        <button type="submit">update post</button>
+    </form>
+</body>
+</html>
